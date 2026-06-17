@@ -1,0 +1,60 @@
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Logs
+# ======================
+*.log
+logs/
+
+# ======================
+# Environment files
+# ======================
+.env
+.env.local
+.env.*.local
+
+# ======================
+# Node / frontend (if any future use)
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ======================
+# Docker
+# ======================
+**/docker-compose.override.yml
+
+# Ignore build cache (optional)
+*.tar
+*.gz
+
+# ======================
+# Kubernetes secrets (VERY IMPORTANT)
+# ======================
+k8s/*secret*.yaml
+k8s/*password*.yaml
+
+# ======================
+# IDE files
+# ======================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ======================
+# PHP
+# ======================
+vendor/
+
+# ======================
+# Backup / temp files
+# ======================
+*.bak
+*.tmp
