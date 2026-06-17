@@ -1,0 +1,27 @@
+version: "3.8"
+
+services:
+  myapp:
+    build: .
+    container_name: myapp
+    ports:
+      - "80:80"
+    networks:
+      - my-network
+    depends_on:
+      - mydb
+
+  mydb:
+    image: mysql
+    container_name: mydb
+    ports:
+      - "3306:3306"
+    networks:
+      - my-network
+    environment:
+      MYSQL_ROOT_PASSWORD: 123
+      MYSQL_DATABASE: carrental
+
+networks:
+  my-network:
+
